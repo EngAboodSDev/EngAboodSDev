@@ -134,7 +134,7 @@ supervising practical training activities, and supporting their software develop
   </tr>
   <tr>
     <td width="33%"><a href="https://github.com/EngAboodSDev/laravel-real-time-chat-api"><img src="https://raw.githubusercontent.com/EngAboodSDev/EngAboodSDev/main/projects/laravel-chat-app.svg" alt="Laravel Real Time Chat App" width="100%"></a></td>
-    <td width="33%"><a href="https://github.com/EngAboodSDev"><img src="https://raw.githubusercontent.com/EngAboodSDev/EngAboodSDev/main/projects/company-profile.png" alt="Company Profile" width="100%"></a></td>
+    <td width="33%"><a href="https://github.com/EngAboodSDev"><img src="https://raw.githubusercontent.com/EngAboodSDev/EngAboodSDev/main/projects/yogc.webp" alt="yogc" width="100%"></a></td>
     <td width="33%"><a href="https://github.com/EngAboodSDev/go-home-clinic"><img src="https://raw.githubusercontent.com/EngAboodSDev/EngAboodSDev/main/projects/go-home-clinic.png" alt="Go Home Clinic" width="100%"></a></td>
   </tr>
    <tr>
