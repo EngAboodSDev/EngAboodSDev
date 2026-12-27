@@ -94,10 +94,13 @@ I am a Highly Motivated and Results-Driven **Software Engineer and Backend Archi
   </summary>
 
 ###  Laravel Full-Stack Web Developer
-**[@ Third Eye Soft](https://thirdeyesoft.com/ar)** | *Sept, 2025 — Present · Sana'a, Yemen*
-- 🚀 Built full-stack applications with Laravel, PHP, and JavaScript.
-- 🗄️ Designed MySQL databases, APIs, and responsive UIs.
-- 🤝 Collaborated with teams to translate business needs into technical solutions.
+**[@ Third Eye Soft](https://thirdeyesoft.com/ar)** | *Jan, 2025 — Sept, 2026 · Sana'a, Yemen*
+- 🚀 Developed full-stack web applications using Laravel, PHP, and JavaScript, integrating MySQL databases, 
+RESTful APIs, and responsive interfaces.
+- 🗄️ Contributed to developing web platforms, business systems, dashboards, and AI-powered solutions, 
+focusing on integration and performance optimization.
+- 👨‍💻 Served as a Technical Supervisor & Trainer, mentoring trainees, providing technical guidance, 
+supervising practical training activities, and supporting their software development skills.
 
 
 ### Freelance Software Engineer & Web Developer
